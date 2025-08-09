@@ -1,5 +1,5 @@
 use crate::errors::ResultDiscardExt;
-use errors::{Error, Result};
+use errors::Result;
 use routes::create_router;
 
 mod errors;

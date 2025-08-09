@@ -7,7 +7,6 @@ use reqwest::StatusCode;
 #[derive(Debug)]
 pub enum Error {
     InternalServerError(String),
-    EnvError,
 }
 
 impl IntoResponse for Error {
@@ -15,10 +14,6 @@ impl IntoResponse for Error {
         match self {
             Error::InternalServerError(msg) => {
                 let body = Json(format!("Internal Server Error: {}", msg));
-                (StatusCode::INTERNAL_SERVER_ERROR, body).into_response()
-            }
-            Error::EnvError => {
-                let body = Json("Failed to source environment variables");
                 (StatusCode::INTERNAL_SERVER_ERROR, body).into_response()
             }
         }
