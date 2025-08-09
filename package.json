@@ -1,0 +1,7 @@
+{
+  "name": "@bnuuy/svelte-rust-template",
+  "version": "0.1.0",
+  "description": "A template for building a SvelteKit frontend with a Rust backend.",
+  "private": true,
+  "type": "module"
+}

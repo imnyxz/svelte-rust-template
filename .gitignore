@@ -1,0 +1,21 @@
+# Rust/Cargo
+/backend/target/
+
+# SvelteKit/Bun/Node
+/frontend/node_modules/
+/frontend/.svelte-kit/
+/frontend/build/
+
+# General
+.DS_Store
+*.log
+
+# Environment variables
+.env
+.env.*
+!/.env.example
+
+# Editor-specific
+.vscode/
+.idea/
+.zed/
